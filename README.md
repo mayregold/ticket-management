@@ -1,6 +1,5 @@
-# ticket-management
-# 🎫 Ticket Management App — Multi-Framework (React + Vue)
 
+#  Ticket Management App — Multi-Framework (React + Vue)
 This project implements the same Ticket Management App in **two frameworks**:
 
 -  React Version — Located in `/react-version`
@@ -16,9 +15,9 @@ This project implements the same Ticket Management App in **two frameworks**:
 
 ---
 
-## 🛠️ How to Run Each Version
+##  How to Run Each Version
 
-### ▶ React Version
+###  React Version
 ```bash
 cd react-version
 npm install
