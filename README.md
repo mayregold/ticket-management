@@ -2,8 +2,8 @@
 
 This project implements the same Ticket Management App in **two frameworks**:
 
-- 🧩 React Version — Located in `/react-version`
-- 🌿 Vue Version — Located in `/vue-version`
+-  React Version — Located in `/react-version`
+-  Vue Version — Located in `/vue-version`
 
 ##  Features Implemented
 - Landing page with wave background and responsive layout
